@@ -19,13 +19,13 @@ let package = Package(
         ),
         .binaryTarget(
             name: "RainforestSDKFramework",
-            url: "https://static.rainforestpay.com/tap-to-phone/rainforest-sdk.0.6.3.zip",
-            checksum: "890bbc009b21a1bb049efa2a50efe057e6fd19d17ec5f11e08c2e512f01da2ee"
+            url: "https://static.rainforestpay.com/tap-to-phone/rainforest-sdk.0.6.4.zip",
+            checksum: "ff43e526afeadda735062226d670f2e85f3cb5a9ae504372fbfa82d47cafcafe"
         ),
         .binaryTarget(
             name: "CloudCommerceFramework",
-            url: "https://static.rainforestpay.com/tap-to-phone/cloud-commerce.0.6.3.zip",
-            checksum: "28c150058de3901d422938e4114fd7f7631335845bb5545316dac917355d8d30"
+            url: "https://static.rainforestpay.com/tap-to-phone/cloud-commerce.0.6.4.zip",
+            checksum: "c0b673590d58d46f2319a134961cb35598706ebcd155f002e4da269f3782f581"
         ),
     ]
 )
